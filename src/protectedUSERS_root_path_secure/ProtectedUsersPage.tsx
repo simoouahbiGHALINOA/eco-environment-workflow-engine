@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import SocialFollowWidget, { FAMILY_AUTH_API_BASE_URL } from '../components/SocialFollowWidget';
-import { ArrowLeft, Github, LogOut, ShieldCheck } from 'lucide-react';
+import { ArrowLeft, Code2, LogOut, ShieldCheck } from 'lucide-react';
 import { sitePath } from '../sitePath';
 
 type ProtectedUser = {
@@ -137,7 +137,7 @@ export default function ProtectedUsersPage() {
         {pageState === 'signed-out' && (
           <div className="protected-users-actions">
             {loginUrl
-              ? <a className="primary-button" href={loginUrl}><Github size={18} /> Continue with GitHub</a>
+              ? <a className="primary-button" href={loginUrl}><Code2 size={18} /> Continue with GitHub</a>
               : <p className="protected-users-alert">GitHub sign-in is unavailable until the API URL is configured.</p>}
             <p>First sign-in creates your protected user record. Later sign-ins update the same record.</p>
           </div>

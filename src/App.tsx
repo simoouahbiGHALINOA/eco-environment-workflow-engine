@@ -4,14 +4,13 @@ import { ECO_STORAGE_KEYS, readEcoCookie, setEcoCookie, writeSessionPreference }
 import {
   ArrowUpRight,
   AudioLines,
+  Camera,
   ChevronRight,
   CircleHelp,
   Clock3,
   Code2,
-  Github,
   House,
   Info,
-  Instagram,
   ListMusic,
   MessageCircle,
   Moon,
@@ -80,7 +79,7 @@ function EcoHeader({
         </nav>
       </div>
       <div className="header-side header-side-right">
-        <a className="header-link github-link repositories-link" href={REPOSITORIES_URL} target="_blank" rel="noreferrer" aria-label="View repositories for simoouahbiGHALINOA"><Github size={16} /><span className="repository-label">Git repo</span></a>
+        <a className="header-link github-link repositories-link" href={REPOSITORIES_URL} target="_blank" rel="noreferrer" aria-label="View repositories for simoouahbiGHALINOA"><Code2 size={16} /><span className="repository-label">Git repo</span></a>
         <a className="header-link github-link ecosystem-source-link" href="https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem" target="_blank" rel="noreferrer" aria-label="Open the ECO ecosystem repository"><ThemeModeIcon className="header-logo-icon" /><span className="ecosystem-label">ECO repo</span></a>
         <a className="icon-button toggle-button" href={PROTECTED_USERS_URL} aria-label="Sign in with GitHub" title="Sign in with GitHub"><UserPlus size={19} /></a>
         <button className="icon-button toggle-button right-toggle" type="button" onClick={onToggleRight} aria-label="Toggle right sidebar" aria-expanded={rightOpen} title="Toggle right sidebar (Ctrl+M)">
@@ -107,9 +106,9 @@ function EcoLeftSidebar({ open, onClose }: { open: boolean; onClose: () => void 
             <a href={sitePath('/#listen')} className="sidebar-link"><ListMusic size={18} /><span>Music library</span></a>
             <div className="sidebar-divider" />
             <a href={SOURCE_URL} className="sidebar-link" target="_blank" rel="noreferrer"><ArrowUpRight size={18} /><span>ECOS-SYS source</span></a>
-            <a href={PROFILE_URL} className="sidebar-link" target="_blank" rel="noreferrer"><Github size={18} /><span>GitHub profile</span></a>
+            <a href={PROFILE_URL} className="sidebar-link" target="_blank" rel="noreferrer"><Code2 size={18} /><span>GitHub profile</span></a>
             <a href={PROTECTED_USERS_URL} className="sidebar-link"><UserPlus size={18} /><span>Protected users</span></a>
-            <a href="https://simoouahbi.github.io/instagram-automation.html" className="sidebar-link" target="_blank" rel="noreferrer"><Instagram size={18} /><span>Instagram Agent</span></a>
+            <a href="https://simoouahbi.github.io/instagram-automation.html" className="sidebar-link" target="_blank" rel="noreferrer"><Camera size={18} /><span>Instagram Agent</span></a>
             <a href={sitePath('/reddit-automation.html')} className="sidebar-link"><MessageCircle size={18} /><span>Reddit Agent</span></a>
           </nav>
           <p className="sidebar-footnote">A small public starting point for the @eco ecosystem.</p>
@@ -177,7 +176,7 @@ function HomePage() {
           <p className="hero-subtitle">A personal home for my work, my ecosystem, and the music I enjoy. Built with @eco and connected to the open source project.</p>
           <div className="hero-actions standardized-actions">
             <a className="primary-button logo-button hero-cta" href="https://0661619230.com"><ThemeModeIcon /> 0661619230.com <ArrowUpRight size={16} /></a>
-            <a className="secondary-button hero-cta" href={PROFILE_URL} target="_blank" rel="noreferrer"><Github size={16} /> GitHub profile <ArrowUpRight size={15} /></a>
+            <a className="secondary-button hero-cta" href={PROFILE_URL} target="_blank" rel="noreferrer"><Code2 size={16} /> GitHub profile <ArrowUpRight size={15} /></a>
             <a className="secondary-button hero-cta" href={sitePath('/about.html')}><Info size={16} /> About <ArrowUpRight size={15} /></a>
             <a className="secondary-button hero-cta" href={sitePath('/music.html')}><AudioLines size={16} /> Music <ArrowUpRight size={15} /></a>
           </div>
@@ -221,7 +220,7 @@ function HomePage() {
       <section className="content-section source-section">
         <div><span className="eyebrow">KEEP IN TOUCH</span><h2>Follow the work.</h2><p>Visit the GitHub profile to follow new work, open a discussion, or get in touch.</p></div>
         <div className="hero-actions">
-          <a className="secondary-button" href={REPOSITORIES_URL} target="_blank" rel="noreferrer"><Github size={17} /> View repositories <ArrowUpRight size={15} /></a>
+          <a className="secondary-button" href={REPOSITORIES_URL} target="_blank" rel="noreferrer"><Code2 size={17} /> View repositories <ArrowUpRight size={15} /></a>
           <a className="secondary-button logo-button" href="https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem" target="_blank" rel="noreferrer"><ThemeModeIcon /> View ECO Projects <ArrowUpRight size={15} /></a>
         </div>
       </section>
@@ -251,7 +250,7 @@ function AboutPage() {
       </section>
       <section className="content-section source-section">
         <div><span className="eyebrow">THE SOURCE</span><h2>Built in the open.</h2><p>Find the main project, its code, and current work in the original repository.</p></div>
-        <a className="secondary-button" href={SOURCE_URL} target="_blank" rel="noreferrer"><Github size={17} /> eco-environment-workflow-engine <ArrowUpRight size={15} /></a>
+        <a className="secondary-button" href={SOURCE_URL} target="_blank" rel="noreferrer"><Code2 size={17} /> eco-environment-workflow-engine <ArrowUpRight size={15} /></a>
       </section>
     </main>
   );
@@ -268,7 +267,7 @@ function EcoFooter() {
       <span className="footer-license">© @eco 2026 · Built with simoouahbiGHALINOA</span>
       <MusicPlayer />
       <a className="footer-github-link" href={REPOSITORIES_URL} target="_blank" rel="noreferrer" aria-label="View all GitHub repositories">
-        <Github size={19} />
+        <Code2 size={19} />
       </a>
       <div className="footer-meta">
         <time dateTime={now.toISOString()}>{now.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}</time>

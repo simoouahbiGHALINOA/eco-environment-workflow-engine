@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { ArrowUpRight, Github } from 'lucide-react';
+import { ArrowUpRight, Code2 } from 'lucide-react';
 import {
   getProfileClickCount,
   isProfileClickTrackingConfigured,
@@ -63,7 +63,7 @@ export default function GitHubFollowButton() {
         onClick={handleClick}
         aria-label="Visit simoouahbiGHALINOA on GitHub"
       >
-        <Github size={16} /> Follow on GitHub <ArrowUpRight size={15} />
+        <Code2 size={16} /> Follow on GitHub <ArrowUpRight size={15} />
       </a>
       <p className="follow-click-note" role={trackingError ? 'alert' : 'status'}>{status}</p>
     </div>
